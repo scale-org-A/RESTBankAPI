@@ -1,0 +1,4 @@
+[source,options="nowrap"]
+----
+{"id":null,"transferFrom":"1234111100000054","transferTo":"00000505","amount":123.22,"description":"Some description","date":null}
+----
